@@ -1,0 +1,41 @@
+body{
+    background-color: lightgray;
+}
+h1{
+    background-color: seashell;
+    color: darkred;
+}
+p{
+    color: gray;
+}
+.links{
+    text-decoration: underline;
+}
+.home{
+    color: green;
+}
+.homes{
+    background-color: lightgreen;
+}
+.about{
+    color: green;
+}
+.abouts{
+    background-color: lightgreen;
+}
+.contact{
+    color: green;
+}
+.contacts{
+    background-color: lightgreen;
+}
+.first{
+    color: gray;
+}
+.second{
+    background-color: aliceblue;
+    color: orange;
+}
+.third{
+    color: gray;
+}
